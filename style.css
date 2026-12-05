@@ -80,3 +80,7 @@ footer{background:var(--ink);color:var(--blush);text-align:center;padding:18px;f
 
 .mini .shot img{object-position:50% 25%}.work.noimg{grid-template-columns:1fr}
 .mini .shot:before{display:none}
+
+.chip{color:var(--ink)}.chip.c3{color:#fff}
+.certs{list-style:none;padding:0;margin:0}.certs li{padding:8px 0;border-bottom:1px dashed rgba(39,21,61,.35);font-size:.9rem}.certs li:last-child{border:0}
+.panel.cyan .lv i{background:rgba(255,255,255,.3)}.panel.cyan .lv i.on{background:var(--lav)}
